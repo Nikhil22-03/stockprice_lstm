@@ -30,6 +30,8 @@ To run the project locally, follow these steps:
 ## Results and Discussion 📊
 In this section, we present the results of our stock market prediction experiments. We discuss the model's performance, its strengths, limitations, and potential areas of improvement. We also provide visualizations of the predicted stock prices and compare them with the actual prices.
 
+<img width="1028" alt="Screenshot" src="https://github.com/Nikhil22-03/stockprice_lstm/blob/master/237241861-2590dc7b-29bb-45ae-b0a2-1bf869db0125.png">
+
 ## Contributing 🤝
 We welcome contributions to enhance the project and make it even more effective. If you have any suggestions, bug fixes, or new features to add, please submit a pull request. We appreciate your contributions!
 
